@@ -17,6 +17,8 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
+model: auto
+model-routing: false
 safe-outputs:
   create-pull-request:
     draft: true
