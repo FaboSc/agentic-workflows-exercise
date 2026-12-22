@@ -6,17 +6,11 @@ on:
   schedule:
     - cron: "0 9 * * *"
   workflow_dispatch:
-permissions:
-  contents: read
-  pull-requests: read
 tools:
   edit: true
   web-fetch:
-  github:
-    toolsets: [default]
 network:
   allowed:
-    - copilot
     - awesome-copilot.github.com
     - github.blog
     - github.com
@@ -25,11 +19,9 @@ engine:
   copilot-sdk: true
 safe-outputs:
   create-pull-request:
-    max: 1
-    draft: false
+    draft: true
     reviewers: [mona]
-    allowed-files:
-      - site/content/github-info.md
+    fallback-as-issue: false
 ---
 
 # Update GitHub Info
